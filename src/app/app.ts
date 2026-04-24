@@ -13,7 +13,7 @@ export class App {
   arrayDeTarefas = signal<Tarefa[]>([]);
 apiURL : string;
 constructor(private http: HttpClient) {
-this.apiURL = 'https://todoapp-backend-8pne.onrender.com';
+this.apiURL = 'https://apitarefasmaria249345erick232414.onrender.com';
 this.READ_tarefas();
 }
 CREATE_tarefa(descricaoNovaTarefa: string) {
